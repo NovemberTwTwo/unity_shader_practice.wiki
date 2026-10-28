@@ -61,8 +61,4 @@ Master Stack은 셰이더 그래프의 종점 노드로 표면상에 드러날 �
 |Single|고정밀도의 float값으로, 현대 컴퓨터 환경(32bit)을 겨냥한다.|
 |Half|저정밀도의 float값으로, 마찬가지로 현대 컴퓨터 환경(16bit)를 겨냥하나 부하가 덜하다.|
 |Switchable|서브 그래프에서만 사용 가능한 값으로, 서브그래프 노드에 의해 그 값이 결정된다.|
-|Inherit|정밀도 상속 규칙에 따라 정밀도를 상속받는다.|
-|Use Graph Precision|선택한 노드를 그래프와 동일한 정밀|
-
-### Target Settings
 
